@@ -1,0 +1,176 @@
+.seat-container {
+  padding: 40px;
+  text-align: center;
+  background: #f8fafc;
+  min-height: 100vh;
+  color: black;
+}
+
+.screen {
+  width: 400px;
+  margin: 30px auto;
+  padding: 12px;
+  background: #ddd;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.hall {
+  margin-top: 30px;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+.row-label {
+  width: 20px;
+  font-weight: bold;
+}
+
+.seat {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+/* Types */
+.silver {
+  background: #94a3b8;
+  color: white;
+}
+
+.gold {
+  background: #f59e0b;
+  color: white;
+}
+
+.platinum {
+  background: #8b5cf6;
+  color: white;
+}
+
+.booked {
+  background: black;
+  color: red;
+  cursor: not-allowed;
+}
+
+.selected {
+  background: #16a34a !important;
+  color: white;
+}
+
+.seat:hover {
+  transform: scale(1.1);
+}
+
+.legend {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.box {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.confirm-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #b91c1c, #ef4444);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.confirm-btn:hover {
+  transform: scale(1.05);
+}  
+@media (max-width: 768px) {
+  .screen {
+    width: 90%;
+  }
+
+  .seat {
+    width: 35px;
+    height: 35px;
+    font-size: 12px;
+  }
+}
+
+
+
+
+
+/* .seat-container {
+  padding: 40px;
+  text-align: center;
+  background: #f8fafc;
+  min-height: 100vh;
+  color: black;
+}
+
+.screen {
+  width: 400px;
+  margin: 30px auto;
+  padding: 12px;
+  background: #ddd;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.seat {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.selected {
+  background: #16a34a !important;
+  color: white;
+}
+
+/* Responsive */
+/* @media (max-width: 768px) {
+  .screen {
+    width: 90%;
+  }
+
+  .seat {
+    width: 35px;
+    height: 35px;
+    font-size: 12px;
+  }
+} */ 

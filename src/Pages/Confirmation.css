@@ -1,0 +1,104 @@
+.confirmation-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  margin-top: 100px;
+
+}
+
+.confirmation-card {
+  background: rgba(255,255,255,0.05);
+  padding: 40px;
+  border: 2px solid black;
+  border-radius: 20px;
+  
+  width: 400px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.success-text {
+  color: #0ba666;
+  margin-top: 20px;
+  font-size: 26px;
+}
+
+.ticket-details p {
+  margin: 10px 0;
+  font-size: 20px;
+  color: black;
+}
+
+.total-amount {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #ffb347;
+  font-weight: bold;
+}
+
+.home-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 18px;
+}
+
+.home-btn:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* .confirmation-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  margin-top: 100px;
+} */
+/* 
+.confirmation-card {
+  padding: 40px;
+  border: 2px solid black;
+  border-radius: 20px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.success-text {
+  color: #0ba666;
+  margin-top: 20px;
+  font-size: 26px;
+} */
+
+/* .home-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+} */
+
+/* Responsive */
+@media (max-width: 768px) {
+  .confirmation-card {
+    width: 90%;
+    padding: 25px;
+  }
+}
